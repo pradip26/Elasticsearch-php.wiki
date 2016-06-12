@@ -26,7 +26,7 @@
 `$result = $elastic->getDocuments($doc);`
 `print_r($result);`
 
-**Filter in elastic search **
+**Filter in elastic search**
 
 `$filter['empid']=100;`
 `$es_query=getESQuery($filter);`
